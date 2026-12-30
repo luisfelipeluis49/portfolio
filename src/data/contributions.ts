@@ -2,11 +2,25 @@ import type { ContributionItem } from "./types";
 
 export const contributions: ContributionItem[] = [
   {
+    id: "laravel-rust",
+    project: "Laravel for Rust",
+    summary: {
+      en: "Proposed boxing test futures in #[laravel::test] so rustc compiles the Tokio runtime and Application::scope once per return type instead of once per test—cutting a 3,510-test binary from OOM (>10 GiB RAM) to 97s and 541–588 MiB.",
+      pt: "Propus encapsular futures em Box no #[laravel::test] para que o rustc compile o runtime Tokio e Application::scope uma vez por tipo de retorno em vez de uma vez por teste—levando um binário de 3.510 testes de OOM (>10 GiB RAM) para 97s e 541–588 MiB.",
+    },
+    links: [
+      {
+        label: { en: "Issue #1671", pt: "Issue #1671" },
+        url: "https://github.com/laravel/rust-framework/issues/1671",
+      },
+    ],
+  },
+  {
     id: "t3-code",
     project: "T3 Code",
     summary: {
-      en: "Reported two bugs in long-running agent threads. A maintainer has fixed one, and I have an open pull request for the other.",
-      pt: "Relatei dois bugs em threads de agentes de longa duração. Um mantenedor já corrigiu um deles, e tenho um pull request aberto para o outro.",
+      en: "Reporting bugs and writing pull requests for issues related to Antigravity integration and long-running agent threads.",
+      pt: "Relatando bugs e escrevendo pull requests para issues relacionadas à integração com o Antigravity e threads de agentes de longa duração.",
     },
     links: [
       {
@@ -30,20 +44,6 @@ export const contributions: ContributionItem[] = [
       {
         label: { en: "PR #1191", pt: "PR #1191" },
         url: "https://github.com/eduwxyz/tucano/pull/1191",
-      },
-    ],
-  },
-  {
-    id: "laravel-rust",
-    project: "Laravel for Rust",
-    summary: {
-      en: "Proposed a change to how its test macro builds async code.",
-      pt: "Propus uma mudança em como a macro de testes monta o código assíncrono.",
-    },
-    links: [
-      {
-        label: { en: "Issue #1671", pt: "Issue #1671" },
-        url: "https://github.com/laravel/rust-framework/issues/1671",
       },
     ],
   },
