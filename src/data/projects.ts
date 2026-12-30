@@ -177,6 +177,11 @@ export const projects: ProjectItem[] = [
     stack: ["TypeScript", "Deno", "Next.js 16", "React 19", "PostgreSQL", "pgvector", "Mastra", "Google Gemini", "ONNX", "Docker"],
     url: "https://github.com/M-Ai-Fintech/mai",
     urlType: "repo",
+    image: "/images/project-mai.jpg",
+    imageCaption: {
+      en: "PLATE 05 — M&A deal orchestration, deterministic valuation & human-in-the-loop decisions",
+      pt: "PRANCHA 05 — Orquestração de M&A, valuation determinístico e decisões humanas",
+    },
     caseStudy: caseStudies.mai,
   },
   {
@@ -222,52 +227,8 @@ export const projects: ProjectItem[] = [
     caseStudy: caseStudies.ignis,
   },
   {
-    slug: "lambda-pdf",
-    index: "07",
-    title: "lambda-pdf",
-    subtitle: {
-      en: "Skia-based HTML-to-PDF engine compiled to inline WASM for AWS Lambda and edge runtimes",
-      pt: "Engine HTML-para-PDF baseada em Skia compilada em WASM inline para AWS Lambda e runtimes edge",
-    },
-    categoryLabel: {
-      en: "Open Source / Systems · WASM",
-      pt: "Open Source / Sistemas · WASM",
-    },
-    badgeTone: "systems",
-    filters: ["systems-ai"],
-    tier: 1,
-    featured: true,
-    summary: {
-      en: "Lightweight, Skia-based HTML-to-PDF generation library (@pdfs/lambda-pdf on npm and JSR) with zero headless browser overhead. Compiles Rust + Skia to inline WebAssembly (wasm32-unknown-emscripten) bundled as a single JS module running on AWS Lambda, Cloudflare Workers, Deno, Node.js, and Bun.",
-      pt: "Biblioteca leve de geração de PDF a partir de HTML baseada em Skia (@pdfs/lambda-pdf no npm e no JSR) com zero overhead de navegador headless. Compila Rust + Skia para WebAssembly inline (wasm32-unknown-emscripten) empacotado em um único módulo JS que roda em AWS Lambda, Cloudflare Workers, Deno, Node.js e Bun.",
-    },
-    highlightMetric: {
-      en: "Zero headless Chromium · Single inline WASM module",
-      pt: "Zero Chromium headless · Módulo WASM inline único",
-    },
-    stack: [
-      "Rust",
-      "TypeScript",
-      "Skia",
-      "WebAssembly (WASM)",
-      "Emscripten",
-      "Cloudflare Workers",
-      "Deno",
-      "JSR",
-      "AWS Lambda",
-    ],
-    url: "https://github.com/luisfelipeluis49/lambda-pdf",
-    urlType: "repo",
-    image: "/images/project-lambda-pdf.jpg",
-    imageCaption: {
-      en: "PLATE 07 — Rust + Skia compiled to inline WASM for serverless AWS Lambda",
-      pt: "PRANCHA 07 — Rust + Skia compilados em WASM inline para AWS Lambda serverless",
-    },
-    caseStudy: caseStudies["lambda-pdf"],
-  },
-  {
     slug: "arya",
-    index: "08",
+    index: "07",
     title: "Arya",
     subtitle: {
       en: "Dual-agent LLM fintech due diligence & Policy Validator Copilot",
@@ -295,7 +256,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "opencity",
-    index: "09",
+    index: "08",
     title: "OpenCity",
     subtitle: {
       en: "3D mobile metaverse city simulation driven by Open Finance events",
@@ -323,7 +284,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "gepeto",
-    index: "10",
+    index: "09",
     title: "GEPETO",
     subtitle: {
       en: "Capstone (TCC) management web portal & Android grading app",
@@ -351,7 +312,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "gammaro-goncalves",
-    index: "11",
+    index: "10",
     title: "Gammaro & Gonçalves Website",
     subtitle: {
       en: "Neo-classical editorial SSR site for a São Paulo corporate law firm",
@@ -377,7 +338,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "casa-santelle",
-    index: "12",
+    index: "11",
     title: "Casa Santelle",
     subtitle: {
       en: "Institutional site & digital catalog for an Italo-Brazilian gelateria",
@@ -401,7 +362,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "porto-facil",
-    index: "13",
+    index: "12",
     title: "Porto Fácil",
     subtitle: {
       en: "Operations dashboard UI prototype for Porto Seguro's Porto Fácil",
@@ -426,7 +387,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "aroma-coffee",
-    index: "14",
+    index: "13",
     title: "Aroma Coffee",
     subtitle: {
       en: "Interactive product showcase UI prototype for canned iced coffee",

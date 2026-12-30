@@ -54,8 +54,8 @@ export const uiCopy = {
         pt: "Projetos Principais",
       },
       subtitle: {
-        en: "Seven products, systems, and open-source engines with full technical case studies.",
-        pt: "Sete produtos, sistemas e engines open-source com estudos de caso técnicos.",
+        en: "Six products, systems, and open-source engines with full technical case studies.",
+        pt: "Seis produtos, sistemas e engines open-source com estudos de caso técnicos.",
       },
       readCaseStudy: {
         en: "Read Case Study",
@@ -72,14 +72,14 @@ export const uiCopy = {
     },
     archive: {
       index: "02",
-      tag: "COMPLETE_INDEX [14]",
+      tag: "COMPLETE_INDEX [13]",
       title: {
         en: "Project Archive",
         pt: "Arquivo Completo de Projetos",
       },
       subtitle: {
-        en: "All 14 verified projects—production systems, open-source tools, award-winning hackathons, client sites, and UI prototypes clearly labeled.",
-        pt: "Todos os 14 projetos verificados—sistemas em produção, ferramentas open-source, hackathons premiados, sites de clientes e protótipos de UI.",
+        en: "All 13 verified projects—production systems, open-source tools, award-winning hackathons, client sites, and UI prototypes clearly labeled.",
+        pt: "Todos os 13 projetos verificados—sistemas em produção, ferramentas open-source, hackathons premiados, sites de clientes e protótipos de UI.",
       },
       showing: {
         en: "Showing",

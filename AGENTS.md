@@ -90,37 +90,33 @@ Every project must display an accurate category badge so production platforms, O
    - Cross-cultural communication intelligence for global teams, in development (public source code). Designed to notice a missing word, a switch of language or an idiom during a meeting and help privately, without a meeting bot. First language pairs: English with Brazilian Portuguese and with Latin American Spanish.
    - **Stack**: TypeScript, Deno, Rust, PostgreSQL, AI / Real-time speech & language intelligence.
 
-7. **lambda-pdf** (`https://github.com/luisfelipeluis49/lambda-pdf`) — *Open Source / Systems · WASM*
-   - Lightweight, Skia-based HTML-to-PDF generation library (`@pdfs/lambda-pdf` on npm and JSR) with zero headless browser overhead. Compiles Rust + Skia to inline WebAssembly (`wasm32-unknown-emscripten`) bundled as a single JS module running on AWS Lambda, Cloudflare Workers, Deno, Node.js, and Bun.
-   - **Stack**: Rust, TypeScript, Skia, WebAssembly (WASM), Emscripten, Cloudflare Workers, Deno, JSR, AWS Lambda.
-
 ### Tier 2 — Award-Winning Hackathons & Academic
-8. **Arya** (`https://github.com/luisfelipeluis49/arya-stark`) — *Hackathon Winner (1st Place) · Fintech AI*
+7. **Arya** (`https://github.com/luisfelipeluis49/arya-stark`) — *Hackathon Winner (1st Place) · Fintech AI*
    - Dual-agent LLM due diligence platform built for the Stark Bank AI Revolution Hackathon (2024). Separate qualitative and quantitative evaluation agents score client risk, flag fraud/AML patterns, and power a Policy Validator Copilot for onboarding and review policies.
    - **Stack**: Python, JavaScript, LLMs, Google BigQuery, GCP App Engine.
 
-9. **OpenCity** (`https://github.com/dpiassi/OpenCity`) — *Hackathon Winner (1st Tech / 4th Overall) · Fintech / 3D*
+8. **OpenCity** (`https://github.com/dpiassi/OpenCity`) — *Hackathon Winner (1st Tech / 4th Overall) · Fintech / 3D*
    - 3D mobile metaverse city simulation built for the BTG Pactual Open Finance Hackathon (2022). Connects Open Finance events (Pix, TED, investments, credit usage) to city happiness, population, and coin yield.
    - **Stack**: Unity 3D, Node.js, AWS Lambda, API Gateway, AWS RDS, AWS S3.
 
-10. **GEPETO** (`https://github.com/Kallardian/GPT`) — *Academic Award (1st Place, 100%) · Web & Mobile*
-    - Capstone (TCC) management and grading platform for ITB/FIEB combining a coordinator/student web portal with an Android mobile grading app for teachers (Role: Mobile Developer; 296 commits).
-    - **Stack**: Java, Dart, TypeScript, T-SQL, ASP.NET, Android.
+9. **GEPETO** (`https://github.com/Kallardian/GPT`) — *Academic Award (1st Place, 100%) · Web & Mobile*
+   - Capstone (TCC) management and grading platform for ITB/FIEB combining a coordinator/student web portal with an Android mobile grading app for teachers (Role: Mobile Developer; 296 commits).
+   - **Stack**: Java, Dart, TypeScript, T-SQL, ASP.NET, Android.
 
 ### Tier 3 — Client Websites & Interactive Prototypes
-11. **Gammaro & Gonçalves Website** *(Built inside ActaZ, closed source)* — *Client Website · Legal / SSR*
+10. **Gammaro & Gonçalves Website** *(Built inside ActaZ, closed source)* — *Client Website · Legal / SSR*
     - Neo-classical editorial institutional SSR website for São Paulo corporate law firm Gammaro & Gonçalves Sociedade de Advogados, built as the flagship `Site/*` module inside ActaZ with OAB Provimento 205/2021 compliance.
     - **Stack**: Inertia v3, React, TypeScript, Tailwind CSS v4, SSR (ActaZ).
 
-12. **Casa Santelle** (`https://casa-santelle.pages.dev/`) — *Client Website · Food & E-Commerce*
+11. **Casa Santelle** (`https://casa-santelle.pages.dev/`) — *Client Website · Food & E-Commerce*
     - Institutional website and category-filtered digital catalog (*Cardápio Santelle*) for an artisanal Italo-Brazilian gelateria and patisserie in São Paulo, featuring WhatsApp Business ordering, corporate gifting, and LGPD-compliant contact flows.
     - **Stack**: HTML, CSS, JavaScript, HTMX 2.0.4, AVIF, Cloudflare Pages.
 
-13. **Porto Fácil** (`https://porto-facil.vercel.app`) — *UI Prototype · Operations Dashboard*
+12. **Porto Fácil** (`https://porto-facil.vercel.app`) — *UI Prototype · Operations Dashboard*
     - Operations dashboard prototype for Porto Seguro's Porto Fácil featuring modal accuracy charts (VUC/HIC/HEC breakdown), service order (O.S.) status tracking, and client/partner management views.
     - **Stack**: Next.js (Pages Router), React, Material UI (MUI), Vercel.
 
-14. **Aroma Coffee** (`https://aroma-coffee.vercel.app/`) — *UI Prototype · Interactive Showcase*
+13. **Aroma Coffee** (`https://aroma-coffee.vercel.app/`) — *UI Prototype · Interactive Showcase*
     - Interactive single-page product showcase prototype for a canned iced coffee brand with animated flavor-slider transitions and dynamic background color theming.
     - **Stack**: Vite, JavaScript, CSS, Vercel.
 
@@ -135,7 +131,7 @@ Every project must display an accurate category badge so production platforms, O
 ## 7. Pre-Delivery Verification Checklist
 Before marking any task complete:
 1. Run strict TypeScript typecheck and production build with zero errors/warnings.
-2. Verify all 14 projects and every external URL resolve cleanly (no broken or typoed links).
+2. Verify all 13 projects and every external URL resolve cleanly (no broken or typoed links).
 3. Test responsive layouts at 375px (mobile), 768px (tablet), and 1440px (desktop).
 4. Confirm keyboard navigation, focus states, and WCAG AA contrast in both themes.
 5. Verify Lighthouse targets: Performance ≥95, Accessibility ≥95, Best Practices ≥95, SEO ≥95.

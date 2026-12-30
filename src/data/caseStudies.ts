@@ -257,42 +257,4 @@ export const caseStudies: Record<string, CaseStudyDetail> = {
       pt: "Engenheiro de Produto & IA Full-Stack",
     },
   },
-  "lambda-pdf": {
-    context: {
-      en: "Generating PDFs on AWS Lambda, Cloudflare Workers, and other serverless or JS runtimes commonly relies on bundling headless Chromium/Puppeteer, causing bloated deployment layers, slow cold starts, and high memory footprints.",
-      pt: "Gerar PDFs no AWS Lambda, Cloudflare Workers e outros runtimes serverless ou JS normalmente exige empacotar Chromium/Puppeteer headless, gerando pacotes pesados, cold starts lentos e alto consumo de memória.",
-    },
-    problem: {
-      en: "Providing deterministic, fast HTML-to-PDF rendering inside serverless constraints across AWS Lambda, Cloudflare Workers, Deno, Node.js, and Bun without managing browser binaries or external sidecar services.",
-      pt: "Oferecer renderização determinística e rápida de HTML para PDF dentro das restrições serverless em AWS Lambda, Cloudflare Workers, Deno, Node.js e Bun sem binários de navegador ou serviços externos.",
-    },
-    architecture: [
-      {
-        en: "Compiles Rust and the Skia graphics engine to WebAssembly via the wasm32-unknown-emscripten target.",
-        pt: "Compila Rust e a engine gráfica Skia para WebAssembly via target wasm32-unknown-emscripten.",
-      },
-      {
-        en: "Bundles the compiled WASM inline into a single JS/TS module published as @pdfs/lambda-pdf on npm and JSR, running on AWS Lambda, Cloudflare Workers, Deno, Node.js, and Bun.",
-        pt: "Empacota o WASM compilado inline em um único módulo JS/TS publicado como @pdfs/lambda-pdf no npm e no JSR, rodando em AWS Lambda, Cloudflare Workers, Deno, Node.js e Bun.",
-      },
-      {
-        en: "Eliminates Chromium binary layers, IPC overhead, and browser lifecycle management in serverless functions.",
-        pt: "Elimina layers de Chromium, overhead de IPC e gerenciamento de processos de navegador em funções serverless.",
-      },
-    ],
-    impact: [
-      {
-        en: "Zero headless browser overhead for serverless PDF generation on AWS Lambda, Cloudflare Workers, Deno, Node.js, and Bun.",
-        pt: "Zero overhead de navegador headless para geração serverless de PDFs em AWS Lambda, Cloudflare Workers, Deno, Node.js e Bun.",
-      },
-      {
-        en: "Published open-source package (@pdfs/lambda-pdf on npm and JSR) consumable with a single module import.",
-        pt: "Pacote open-source publicado (@pdfs/lambda-pdf no npm e no JSR) pronto para uso com importação única.",
-      },
-    ],
-    role: {
-      en: "Author & Systems Engineer",
-      pt: "Autor & Engenheiro de Sistemas",
-    },
-  },
 };

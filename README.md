@@ -7,8 +7,8 @@ Built as a static-first Next.js application (`output: "export"`) with TypeScript
 ## Features
 
 - **Hero & Verified Impact Strip**: Positioning, direct contact/CV CTAs, and four verified career metrics (`21M` users served, `80%` faster delivery via AI-first workflows, `5 · 12 · 7` team/project/client leadership, `60% / 200%` API and mobile render speedups).
-- **Featured Flagship Case Studies (`/projects/[slug]`)**: Statically pre-rendered deep dives for **Moien**, **ActaZ**, **Bloodgres**, **blood-pdf**, **M&Ai**, **Ignis (IgnisTalks)**, and **lambda-pdf**.
-- **Filterable Project Archive (14 Projects)**: Client-side category filters (`All`, `Production & Products`, `Systems & AI`, `Hackathons & Academic`, `Client Sites & Prototypes`) with explicit badges for UI prototypes and repository notes.
+- **Featured Flagship Case Studies (`/projects/[slug]`)**: Statically pre-rendered deep dives for **Moien**, **ActaZ**, **Bloodgres**, **blood-pdf**, **M&Ai**, and **Ignis (IgnisTalks)**.
+- **Filterable Project Archive (13 Projects)**: Client-side category filters (`All`, `Production & Products`, `Systems & AI`, `Hackathons & Academic`, `Client Sites & Prototypes`) with explicit badges for UI prototypes and repository notes.
 - **Open-Source Contributions**: Bugs, fixes, and designs contributed to **T3 Code**, **Tucano**, **Laravel for Rust**, and **Capacitor**.
 - **Experience, Honors & Skills**: Chronological timeline across 8 roles, hackathon/academic honors, education, spoken languages, and a domain-grouped technical skills matrix.
 - **Bilingual & Theme Support**: Persistent **EN / PT-BR** language toggle and **Light / Dark** theme toggle.
