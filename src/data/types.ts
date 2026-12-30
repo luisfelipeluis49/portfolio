@@ -45,8 +45,8 @@ export interface ProjectItem {
   summary: LocalizedText;
   highlightMetric?: LocalizedText;
   stack: string[];
-  url: string;
-  urlType: "live" | "repo";
+  url?: string;
+  urlType?: "live" | "repo";
   image?: string;
   imageCaption?: LocalizedText;
   caseStudy?: CaseStudyDetail;
@@ -85,4 +85,16 @@ export interface SkillGroup {
   code: string;
   title: LocalizedText;
   items: string[];
+}
+
+export interface ContributionLink {
+  label: LocalizedText;
+  url: string;
+}
+
+export interface ContributionItem {
+  id: string;
+  project: string;
+  summary: LocalizedText;
+  links: ContributionLink[];
 }

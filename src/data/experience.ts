@@ -2,6 +2,28 @@ import type { ExperienceItem } from "./types";
 
 export const experiences: ExperienceItem[] = [
   {
+    id: "independent",
+    company: "Independent",
+    role: { en: "Software Engineer", pt: "Engenheiro de Software" },
+    location: { en: "São Paulo, Brazil", pt: "São Paulo, Brasil" },
+    period: { en: "Oct 2026 – Present", pt: "Out 2026 – Atual" },
+    stack: ["Rust", "Blood", "TypeScript", "React", "PostgreSQL", "WebAssembly", "GitHub Actions"],
+    bullets: [
+      {
+        en: "Building ActaZ, a legal ERP for Brazilian law firms.",
+        pt: "Construindo o ActaZ, um ERP jurídico para escritórios de advocacia brasileiros.",
+      },
+      {
+        en: "Maintaining Bloodgres, an embeddable PostgreSQL-dialect database, and blood-pdf, an HTML-to-PDF engine.",
+        pt: "Mantendo o Bloodgres, um banco de dados embutível com dialeto PostgreSQL, e o blood-pdf, um motor de HTML para PDF.",
+      },
+      {
+        en: "Contributing bug reports and fixes to the open-source tools I use.",
+        pt: "Contribuindo com relatos de bugs e correções nas ferramentas open source que uso.",
+      },
+    ],
+  },
+  {
     id: "aprova",
     company: "Aprova",
     role: {
@@ -25,6 +47,7 @@ export const experiences: ExperienceItem[] = [
       "AWS",
       "SQS",
       "Terraform",
+      "Datadog",
       "Vitest",
       "Jest",
       "Claude Code",

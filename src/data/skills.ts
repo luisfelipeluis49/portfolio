@@ -8,7 +8,7 @@ export const skillGroups: SkillGroup[] = [
       en: "Languages",
       pt: "Linguagens",
     },
-    items: ["TypeScript", "JavaScript", "Rust", "Go", "Python", "C#", "Java", "Dart", "SQL / T-SQL"],
+    items: ["TypeScript", "JavaScript", "Rust", "Blood", "Go", "Python", "C#", "Java", "Dart", "SQL / T-SQL"],
   },
   {
     id: "frontend-mobile",
@@ -71,6 +71,8 @@ export const skillGroups: SkillGroup[] = [
       "Nginx",
       "Vitest",
       "Jest",
+      "Datadog",
+      "GitHub Actions",
       "CI/CD",
     ],
   },
@@ -84,6 +86,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "Claude Code",
       "GitHub Copilot",
+      "Mastra",
       "Multi-Agent CI Workflows",
       "LLM Evaluation & Dual-Agent Systems",
       "pgvector RAG",

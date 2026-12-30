@@ -18,6 +18,7 @@ export const uiCopy = {
   nav: {
     featured: { en: "Featured", pt: "Destaques" },
     archive: { en: "Archive", pt: "Arquivo" },
+    openSource: { en: "Open Source", pt: "Open Source" },
     experience: { en: "Experience", pt: "Experiência" },
     honors: { en: "Honors", pt: "Prêmios" },
     skills: { en: "Skills", pt: "Stack" },
@@ -53,8 +54,8 @@ export const uiCopy = {
         pt: "Projetos Principais",
       },
       subtitle: {
-        en: "Four production platforms, systems, and open-source engines with full technical case studies.",
-        pt: "Quatro plataformas em produção, sistemas e engines open-source com estudos de caso técnicos.",
+        en: "Seven products, systems, and open-source engines with full technical case studies.",
+        pt: "Sete produtos, sistemas e engines open-source com estudos de caso técnicos.",
       },
       readCaseStudy: {
         en: "Read Case Study",
@@ -71,14 +72,14 @@ export const uiCopy = {
     },
     archive: {
       index: "02",
-      tag: "COMPLETE_INDEX [11]",
+      tag: "COMPLETE_INDEX [14]",
       title: {
         en: "Project Archive",
         pt: "Arquivo Completo de Projetos",
       },
       subtitle: {
-        en: "All 11 verified projects—production systems, open-source tools, award-winning hackathons, client sites, and UI prototypes clearly labeled.",
-        pt: "Todos os 11 projetos verificados—sistemas em produção, ferramentas open-source, hackathons premiados, sites de clientes e protótipos de UI.",
+        en: "All 14 verified projects—production systems, open-source tools, award-winning hackathons, client sites, and UI prototypes clearly labeled.",
+        pt: "Todos os 14 projetos verificados—sistemas em produção, ferramentas open-source, hackathons premiados, sites de clientes e protótipos de UI.",
       },
       showing: {
         en: "Showing",
@@ -93,8 +94,20 @@ export const uiCopy = {
         pt: "projetos",
       },
     },
-    experience: {
+    openSource: {
       index: "03",
+      tag: "OPEN_SOURCE_LEDGER",
+      title: {
+        en: "Open-Source Contributions",
+        pt: "Contribuições Open Source",
+      },
+      subtitle: {
+        en: "Bugs, fixes and designs from tools I use myself.",
+        pt: "Bugs, correções e design em ferramentas que eu mesmo uso.",
+      },
+    },
+    experience: {
+      index: "04",
       tag: "CAREER_LEDGER",
       title: {
         en: "Experience",
@@ -106,7 +119,7 @@ export const uiCopy = {
       },
     },
     honors: {
-      index: "04",
+      index: "05",
       tag: "HONORS_AND_ACADEMICS",
       title: {
         en: "Honors, Awards & Education",
@@ -126,7 +139,7 @@ export const uiCopy = {
       },
     },
     skills: {
-      index: "05",
+      index: "06",
       tag: "SYSTEM_CAPABILITIES",
       title: {
         en: "Technical Skills",

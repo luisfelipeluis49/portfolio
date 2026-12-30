@@ -27,7 +27,7 @@ export function FeaturedProjects() {
         {featuredProjects.map((project) => (
           <article
             key={project.slug}
-            className="group flex flex-col justify-between bg-[var(--surface)] p-6 transition-colors hover:bg-[var(--bg)]"
+            className="group flex flex-col justify-between bg-[var(--surface)] p-6 transition-colors hover:bg-[var(--bg)] md:last:odd:col-span-2"
           >
             <div>
               {/* Top index + category */}
@@ -87,6 +87,12 @@ export function FeaturedProjects() {
               <p className="mt-4 text-sm leading-relaxed text-[var(--ink-muted)]">
                 {project.summary[locale]}
               </p>
+
+              {project.repositoryNote ? (
+                <p className="mt-3 font-mono text-[11px] text-[var(--ink-muted)]">
+                  {project.repositoryNote[locale]}
+                </p>
+              ) : null}
             </div>
 
             <div className="mt-6 border-t border-[var(--rule)] pt-5">
@@ -117,19 +123,21 @@ export function FeaturedProjects() {
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </Link>
 
-                <a
-                  href={project.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 font-mono text-xs text-[var(--ink-muted)] transition-colors hover:text-[var(--ink)]"
-                >
-                  <span>
-                    {project.urlType === "live"
-                      ? copy.visitLive[locale]
-                      : copy.viewRepo[locale]}
-                  </span>
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </a>
+                {project.url ? (
+                  <a
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-mono text-xs text-[var(--ink-muted)] transition-colors hover:text-[var(--ink)]"
+                  >
+                    <span>
+                      {project.urlType === "live"
+                        ? copy.visitLive[locale]
+                        : copy.viewRepo[locale]}
+                    </span>
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                ) : null}
               </div>
             </div>
           </article>

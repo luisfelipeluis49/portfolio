@@ -136,19 +136,21 @@ export function ProjectArchive() {
 
             {/* Links */}
             <div className="flex flex-wrap items-center gap-3 md:col-span-2 md:flex-col md:items-end md:gap-2">
-              <a
-                href={project.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-mono text-xs font-medium text-[var(--ink)] transition-colors hover:text-[var(--accent)]"
-              >
-                <span>
-                  {project.urlType === "live"
-                    ? uiCopy.sections.featured.visitLive[locale]
-                    : uiCopy.sections.featured.viewRepo[locale]}
-                </span>
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
+              {project.url ? (
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-mono text-xs font-medium text-[var(--ink)] transition-colors hover:text-[var(--accent)]"
+                >
+                  <span>
+                    {project.urlType === "live"
+                      ? uiCopy.sections.featured.visitLive[locale]
+                      : uiCopy.sections.featured.viewRepo[locale]}
+                  </span>
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              ) : null}
 
               {project.featured ? (
                 <Link

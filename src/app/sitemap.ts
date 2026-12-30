@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: `${BASE_URL}/`,
-      lastModified: new Date("2026-12-13"),
+      lastModified: new Date("2026-12-30"),
       changeFrequency: "monthly",
       priority: 1,
     },

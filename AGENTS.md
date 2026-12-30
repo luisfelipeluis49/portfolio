@@ -25,25 +25,28 @@ Use only these verified details. Never invent employers, dates, metrics, testimo
 ## 3. Experience Timeline
 Standardize on CV dates below unless the user overrides them:
 
-1. **Aprova — Software Engineer** *(Remote from Brazil | Jan 2026 – Oct 2026)*
-   - Stack: Angular, NestJS, Node.js, PostgreSQL, MongoDB, AWS, SQS, Terraform, Vitest, Jest, Claude Code.
+1. **Independent — Software Engineer** *(São Paulo, Brazil | Oct 2026 – Present)*
+   - Stack: Rust, Blood, TypeScript, React, PostgreSQL, WebAssembly, GitHub Actions.
+   - Building ActaZ, a legal ERP for Brazilian law firms; maintaining Bloodgres (embeddable PostgreSQL-dialect database) and blood-pdf (HTML-to-PDF engine); contributing bug reports and fixes to open-source tools.
+2. **Aprova — Software Engineer** *(Remote from Brazil | Jan 2026 – Oct 2026)*
+   - Stack: Angular, NestJS, Node.js, PostgreSQL, MongoDB, AWS, SQS, Terraform, Datadog, Vitest, Jest, Claude Code.
    - Migrated 4 monolith features to microservices (MongoDB → PostgreSQL) serving 21M users; resolved concurrency issues across 5 core services using AWS SQS; managed AWS infra with Terraform; cut dev time 80% with AI-first workflows and reviewed 100+ AI PRs.
-2. **BAMHUB Media — Lead Software Engineer & Full Stack Software Engineer** *(Remote from Brazil | Apr 2024 – Nov 2025; Lead from Jan 2025)*
+3. **BAMHUB Media — Lead Software Engineer & Full Stack Software Engineer** *(Remote from Brazil | Apr 2024 – Nov 2025; Lead from Jan 2025)*
    - Stack: Svelte 4/5, Vite, Capacitor, TypeScript, Node.js, Fastify, Supabase, Supabase Storage, Mangopay, Chart.js, Vitest, GitHub Copilot.
    - Led 5 engineers delivering 12 projects to 7 international clients; cut bug-fixing time 50%; integrated Mangopay payments/wallets; refactored Moien API (+60% response time, 2M users) and migrated SvelteKit → Svelte + Vite + Capacitor (+200% render speed); migrated JS Svelte 4 → TS Svelte 5; built design system + Chart.js across 6 product surfaces.
-3. **DSHOW — Full Stack Software Engineer** *(São Paulo, Brazil | Apr 2023 – Mar 2024)*
+4. **DSHOW — Full Stack Software Engineer** *(São Paulo, Brazil | Apr 2023 – Mar 2024)*
    - Stack: JavaScript, React, Next.js, Node.js, Express, PostgreSQL.
    - Built and deployed a consumer-facing booking platform processing 30 monthly bookings.
-4. **KOODE — Full Stack Software Engineer Jr.** *(São Paulo, Brazil | Jun 2022 – Dec 2022)*
+5. **KOODE — Full Stack Software Engineer Jr.** *(São Paulo, Brazil | Jun 2022 – Dec 2022)*
    - Stack: C#, .NET, TypeScript, Angular, Flutter, Bootstrap, JavaScript, Nginx.
    - Rebuilt Travelex Confidence website (80% faster load); automated commission updates via RPA + .NET (saving 16h/month); built FAHZ Ambev internal platform in Angular + .NET + Nginx (Lighthouse 92); integrated Android/iOS identity proof SDK into Flutter app.
-5. **SoluCX — Summer Internship** *(São Paulo, Brazil | Jan 2022 – Apr 2022)*
+6. **SoluCX — Summer Internship** *(São Paulo, Brazil | Jan 2022 – Apr 2022)*
    - Stack: Python, Google Apps Script, Power BI.
    - Built CX dashboards for Tribanco and Aero Boticário (5,000+ interactions, 3 key pain points); established campaign standards reducing costs by up to 30%.
-6. **Huawei - FUSP (USP) — AI Scientific Research Initiation** *(São Paulo, Brazil | Jul 2021 – Mar 2022)*
+7. **Huawei - FUSP (USP) — AI Scientific Research Initiation** *(São Paulo, Brazil | Jul 2021 – Mar 2022)*
    - Stack: Python, Docker, Cloud, CSV, Pandas, Texthero.
    - Developed and deployed a Dockerized Industry 4.0 AI system to classify technical articles.
-7. **Barueri Municipal Health Department — IT Intern** *(Barueri, Brazil | Mar 2019 – Jun 2020)*
+8. **Barueri Municipal Health Department — IT Intern** *(Barueri, Brazil | Mar 2019 – Jun 2020)*
    - Supported municipal health IT operations, data collection, spreadsheets, and equipment logistics.
 
 ## 4. Education & Honors
@@ -66,46 +69,58 @@ Every project must display an accurate category badge so production platforms, O
    - **Contribution**: Refactored API routes for 60% faster response time (2M–10M target users); converted SvelteKit to Svelte + Vite inside Capacitor for iOS/Android (200% faster rendering via CSR over SSR); migrated JS Svelte 4 → TS Svelte 5; integrated Supabase Storage, third-party real estate APIs, and Mangopay payments.
    - **Stack**: Svelte 5, Vite, Capacitor, TypeScript, Node.js, Fastify, Supabase, Mangopay, Chart.js.
 
-2. **ActaZ** (`https://github.com/luisfelipeluis49/actaz`) — *Product / Systems · Legal ERP*
-   - Cloud-based Brazilian legal ERP ("One Stop Shop") for law firms unifying institutional SSR website, CRM, legal operations (cases, deterministic deadline engine, DJEN integration, GED), and firm administration (RBAC, finances, LGPD/EOAB/CFOAB compliance) in a single compiled full-stack binary.
+2. **ActaZ** (`https://actaz.com.br`) — *Product / Systems · Legal ERP*
+   - Closed-source cloud-based Brazilian legal ERP ("One Stop Shop") for law firms unifying institutional SSR website, CRM, legal operations (cases, deterministic deadline engine, DJEN integration, GED), and firm administration (RBAC, finances, LGPD/EOAB/CFOAB compliance) in a single compiled full-stack binary. (Product site is in Portuguese.)
    - **Highlights**: Shared-schema multi-tenancy (`firm_id`), PostgreSQL `pgvector` RAG, row-locked financial triggers, and automated multi-agent CI workflow (545+ commits).
-   - **Stack**: Rust (`laravel-rust`, migrating to Go/`laravel-go`), Inertia v3, React, TypeScript, Tailwind CSS v4, PostgreSQL 16+.
+   - **Stack**: Rust (`laravel-rust`), Inertia v3, React, TypeScript, Tailwind CSS v4, PostgreSQL 16+.
 
-3. **Ignis (IgnisTalks)** (`https://ignis.ignistalks.deno.net/`) — *Product · AI Communication*
-   - Real-time cross-cultural communication intelligence for global teams. Whispers missing words, false friends, idioms, and cultural "soft nos" privately in ~1 second alongside Zoom, Teams, Meet, Slack, WhatsApp, or in-room calls—with no meeting bot and no voice recording (GDPR, LGPD, and EU AI Act privacy by design), plus 5-minute spoken post-meeting role-play practice.
-   - **Stack**: TypeScript, Deno, AI / Real-time speech & language intelligence.
+3. **Bloodgres** (`https://github.com/bloodgres/bloodgres`) — *Open Source / Systems · Database*
+   - Embeddable PostgreSQL-dialect database written from scratch in Blood. Runs inside your process, in the browser as a 1.5 MiB WebAssembly module, or behind a standard PostgreSQL connection. Results are checked against a live PostgreSQL 16.
+   - **Stack**: Blood, Rust, WebAssembly (WASM), TypeScript, PostgreSQL protocol, pgvector, Tokio.
 
-4. **lambda-pdf** (`https://github.com/luisfelipeluis49/lambda-pdf`) — *Open Source / Systems · WASM*
-   - Lightweight, Skia-based HTML-to-PDF generation library (`@aprova/lambda-pdf` on JSR) targeting AWS Lambda with zero headless browser overhead. Compiles Rust + Skia to inline WebAssembly (`wasm32-unknown-emscripten`) bundled as a single Lambda-friendly JS module.
-   - **Stack**: Rust, TypeScript, Skia, WebAssembly (WASM), Emscripten, Deno, JSR, AWS Lambda.
+4. **blood-pdf** (`https://github.com/luisfelipeluis49/blood-pdf`) — *Open Source / Systems · WASM*
+   - Turns HTML and CSS into PDF without a browser, in one WebAssembly file of about a third of a megabyte. Runs on Cloudflare Workers, Node.js, Deno, Bun and in browsers. Early version, in active development.
+   - **Stack**: Blood, WebAssembly (WASM), JavaScript, Cloudflare Workers, Node.js, Deno, Bun.
+
+5. **M&Ai** (`https://github.com/M-Ai-Fintech/mai`) — *In Development · Fintech AI*
+   - Platform for mergers and acquisitions work, in development. Brings together specialised AI agents, valuation and buyer matching engines, document generation and a workspace for bankers. Runs locally with demo data.
+   - **Stack**: TypeScript, Deno, Next.js 16, React 19, PostgreSQL, pgvector, Mastra, Google Gemini, ONNX, Docker.
+
+6. **Ignis (IgnisTalks)** (`https://github.com/luisfelipeluis49/ignis`) — *In Development · AI Communication*
+   - Cross-cultural communication intelligence for global teams, in development (public source code). Designed to notice a missing word, a switch of language or an idiom during a meeting and help privately, without a meeting bot. First language pairs: English with Brazilian Portuguese and with Latin American Spanish.
+   - **Stack**: TypeScript, Deno, Rust, PostgreSQL, AI / Real-time speech & language intelligence.
+
+7. **lambda-pdf** (`https://github.com/luisfelipeluis49/lambda-pdf`) — *Open Source / Systems · WASM*
+   - Lightweight, Skia-based HTML-to-PDF generation library (`@pdfs/lambda-pdf` on npm and JSR) with zero headless browser overhead. Compiles Rust + Skia to inline WebAssembly (`wasm32-unknown-emscripten`) bundled as a single JS module running on AWS Lambda, Cloudflare Workers, Deno, Node.js, and Bun.
+   - **Stack**: Rust, TypeScript, Skia, WebAssembly (WASM), Emscripten, Cloudflare Workers, Deno, JSR, AWS Lambda.
 
 ### Tier 2 — Award-Winning Hackathons & Academic
-5. **Arya** (`https://github.com/luisfelipeluis49/arya-stark`) — *Hackathon Winner (1st Place) · Fintech AI*
+8. **Arya** (`https://github.com/luisfelipeluis49/arya-stark`) — *Hackathon Winner (1st Place) · Fintech AI*
    - Dual-agent LLM due diligence platform built for the Stark Bank AI Revolution Hackathon (2024). Separate qualitative and quantitative evaluation agents score client risk, flag fraud/AML patterns, and power a Policy Validator Copilot for onboarding and review policies.
    - **Stack**: Python, JavaScript, LLMs, Google BigQuery, GCP App Engine.
 
-6. **OpenCity** (`https://github.com/dpiassi/OpenCity`) — *Hackathon Winner (1st Tech / 4th Overall) · Fintech / 3D*
+9. **OpenCity** (`https://github.com/dpiassi/OpenCity`) — *Hackathon Winner (1st Tech / 4th Overall) · Fintech / 3D*
    - 3D mobile metaverse city simulation built for the BTG Pactual Open Finance Hackathon (2022). Connects Open Finance events (Pix, TED, investments, credit usage) to city happiness, population, and coin yield.
    - **Stack**: Unity 3D, Node.js, AWS Lambda, API Gateway, AWS RDS, AWS S3.
 
-7. **GEPETO** (`https://github.com/Kallardian/GPT`) — *Academic Award (1st Place, 100%) · Web & Mobile*
-   - Capstone (TCC) management and grading platform for ITB/FIEB combining a coordinator/student web portal with an Android mobile grading app for teachers (Role: Mobile Developer; 296 commits).
-   - **Stack**: Java, Dart, TypeScript, T-SQL, ASP.NET, Android.
+10. **GEPETO** (`https://github.com/Kallardian/GPT`) — *Academic Award (1st Place, 100%) · Web & Mobile*
+    - Capstone (TCC) management and grading platform for ITB/FIEB combining a coordinator/student web portal with an Android mobile grading app for teachers (Role: Mobile Developer; 296 commits).
+    - **Stack**: Java, Dart, TypeScript, T-SQL, ASP.NET, Android.
 
 ### Tier 3 — Client Websites & Interactive Prototypes
-8. **Gammaro & Gonçalves Website** (`https://github.com/luisfelipeluis49/actaz`) — *Client Website · Legal / SSR*
-   - Neo-classical editorial institutional SSR website for São Paulo corporate law firm Gammaro & Gonçalves Sociedade de Advogados, built as the flagship `Site/*` module inside ActaZ with OAB Provimento 205/2021 compliance.
-   - **Stack**: Inertia v3, React, TypeScript, Tailwind CSS v4, SSR (inside ActaZ).
+11. **Gammaro & Gonçalves Website** *(Built inside ActaZ, closed source)* — *Client Website · Legal / SSR*
+    - Neo-classical editorial institutional SSR website for São Paulo corporate law firm Gammaro & Gonçalves Sociedade de Advogados, built as the flagship `Site/*` module inside ActaZ with OAB Provimento 205/2021 compliance.
+    - **Stack**: Inertia v3, React, TypeScript, Tailwind CSS v4, SSR (ActaZ).
 
-9. **Casa Santelle** (`https://casa-santelle.pages.dev/`) — *Client Website · Food & E-Commerce*
-   - Institutional website and category-filtered digital catalog (*Cardápio Santelle*) for an artisanal Italo-Brazilian gelateria and patisserie in São Paulo, featuring WhatsApp Business ordering, corporate gifting, and LGPD-compliant contact flows.
-   - **Stack**: HTML, CSS, JavaScript, HTMX 2.0.4, AVIF, Cloudflare Pages.
+12. **Casa Santelle** (`https://casa-santelle.pages.dev/`) — *Client Website · Food & E-Commerce*
+    - Institutional website and category-filtered digital catalog (*Cardápio Santelle*) for an artisanal Italo-Brazilian gelateria and patisserie in São Paulo, featuring WhatsApp Business ordering, corporate gifting, and LGPD-compliant contact flows.
+    - **Stack**: HTML, CSS, JavaScript, HTMX 2.0.4, AVIF, Cloudflare Pages.
 
-10. **Porto Fácil** (`https://porto-facil.vercel.app`) — *UI Prototype · Operations Dashboard*
+13. **Porto Fácil** (`https://porto-facil.vercel.app`) — *UI Prototype · Operations Dashboard*
     - Operations dashboard prototype for Porto Seguro's Porto Fácil featuring modal accuracy charts (VUC/HIC/HEC breakdown), service order (O.S.) status tracking, and client/partner management views.
     - **Stack**: Next.js (Pages Router), React, Material UI (MUI), Vercel.
 
-11. **Aroma Coffee** (`https://aroma-coffee.vercel.app/`) — *UI Prototype · Interactive Showcase*
+14. **Aroma Coffee** (`https://aroma-coffee.vercel.app/`) — *UI Prototype · Interactive Showcase*
     - Interactive single-page product showcase prototype for a canned iced coffee brand with animated flavor-slider transitions and dynamic background color theming.
     - **Stack**: Vite, JavaScript, CSS, Vercel.
 
@@ -120,7 +135,7 @@ Every project must display an accurate category badge so production platforms, O
 ## 7. Pre-Delivery Verification Checklist
 Before marking any task complete:
 1. Run strict TypeScript typecheck and production build with zero errors/warnings.
-2. Verify all 11 projects and every external URL resolve cleanly (no broken or typoed links).
+2. Verify all 14 projects and every external URL resolve cleanly (no broken or typoed links).
 3. Test responsive layouts at 375px (mobile), 768px (tablet), and 1440px (desktop).
 4. Confirm keyboard navigation, focus states, and WCAG AA contrast in both themes.
 5. Verify Lighthouse targets: Performance ≥95, Accessibility ≥95, Best Practices ≥95, SEO ≥95.

@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Luís Silva — Full-Stack Software Engineer",
     description:
-      "Full-Stack Software Engineer based in São Paulo (GMT-3). 21M-user migrations, team leadership, and AI-first engineering.",
+      "Full-Stack Software Engineer based in São Paulo (GMT-3). Systems serving 21M users, team leadership, and AI-first engineering.",
     images: ["/images/hero-editorial.jpg"],
   },
 };

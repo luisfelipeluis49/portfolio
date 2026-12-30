@@ -59,7 +59,11 @@ export function CaseStudyView({ project }: CaseStudyViewProps) {
         </p>
 
         {/* TUI-style spec ledger */}
-        <div className="mt-8 grid divide-y divide-[var(--rule)] border border-[var(--rule-strong)] bg-[var(--surface)] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+        <div
+          className={`mt-8 grid divide-y divide-[var(--rule)] border border-[var(--rule-strong)] bg-[var(--surface)] sm:divide-x sm:divide-y-0 ${
+            project.url ? "sm:grid-cols-3" : "sm:grid-cols-2"
+          }`}
+        >
           <div className="p-4">
             <p className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">
               {copy.roleLabel[locale]}
@@ -78,26 +82,28 @@ export function CaseStudyView({ project }: CaseStudyViewProps) {
             </p>
           </div>
 
-          <div className="flex items-center justify-between p-4">
-            <div>
-              <p className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">
-                EXTERNAL LINK
-              </p>
-              <a
-                href={project.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-1 inline-flex items-center gap-1 font-mono text-xs font-medium text-[var(--ink)] hover:text-[var(--accent)]"
-              >
-                <span>
-                  {project.urlType === "live"
-                    ? uiCopy.sections.featured.visitLive[locale]
-                    : uiCopy.sections.featured.viewRepo[locale]}
-                </span>
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
+          {project.url ? (
+            <div className="flex items-center justify-between p-4">
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">
+                  EXTERNAL LINK
+                </p>
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-flex items-center gap-1 font-mono text-xs font-medium text-[var(--ink)] hover:text-[var(--accent)]"
+                >
+                  <span>
+                    {project.urlType === "live"
+                      ? uiCopy.sections.featured.visitLive[locale]
+                      : uiCopy.sections.featured.viewRepo[locale]}
+                  </span>
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              </div>
             </div>
-          </div>
+          ) : null}
         </div>
 
         {/* Newspaper editorial plate */}

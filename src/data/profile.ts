@@ -53,8 +53,8 @@ export const profile = {
       id: "aprova-scale",
       value: "21M",
       label: {
-        en: "Users Migrated",
-        pt: "Usuários Migrados",
+        en: "Users Served",
+        pt: "Usuários Atendidos",
       },
       detail: {
         en: "4 monolith features moved to microservices (MongoDB → PostgreSQL)",

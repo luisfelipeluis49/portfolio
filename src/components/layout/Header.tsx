@@ -12,9 +12,10 @@ export function Header() {
   const navItems = [
     { href: "/#featured", label: uiCopy.nav.featured[locale], code: "01" },
     { href: "/#archive", label: uiCopy.nav.archive[locale], code: "02" },
-    { href: "/#experience", label: uiCopy.nav.experience[locale], code: "03" },
-    { href: "/#honors", label: uiCopy.nav.honors[locale], code: "04" },
-    { href: "/#skills", label: uiCopy.nav.skills[locale], code: "05" },
+    { href: "/#open-source", label: uiCopy.nav.openSource[locale], code: "03" },
+    { href: "/#experience", label: uiCopy.nav.experience[locale], code: "04" },
+    { href: "/#honors", label: uiCopy.nav.honors[locale], code: "05" },
+    { href: "/#skills", label: uiCopy.nav.skills[locale], code: "06" },
   ];
 
   return (

@@ -62,6 +62,10 @@ export const projects: ProjectItem[] = [
     filters: ["production", "systems-ai"],
     tier: 1,
     featured: true,
+    repositoryNote: {
+      en: "Closed source. The product site is in Portuguese.",
+      pt: "Código fechado. O site do produto está em português.",
+    },
     summary: {
       en: "Cloud-based Brazilian legal ERP ('One Stop Shop') unifying institutional SSR website, CRM, legal operations (cases, deterministic deadline engine, DJEN integration, GED), and firm administration (RBAC, finances, LGPD/EOAB/CFOAB compliance) in a single compiled full-stack binary.",
       pt: "ERP jurídico brasileiro na nuvem ('One Stop Shop') unificando site institucional SSR, CRM, operações jurídicas (processos, motor determinístico de prazos, integração DJEN, GED) e administração do escritório (RBAC, financeiro, conformidade LGPD/EOAB/CFOAB) em um único binário compilado.",
@@ -72,7 +76,6 @@ export const projects: ProjectItem[] = [
     },
     stack: [
       "Rust",
-      "Go (migrating)",
       "Inertia v3",
       "React",
       "TypeScript",
@@ -80,56 +83,51 @@ export const projects: ProjectItem[] = [
       "PostgreSQL 16+",
       "pgvector",
     ],
-    url: "https://github.com/luisfelipeluis49/actaz",
-    urlType: "repo",
+    url: "https://actaz.com.br",
+    urlType: "live",
     image: "/images/project-actaz.jpg",
     imageCaption: {
-      en: "PLATE 02 — Single-binary Rust/Go legal ERP, multi-tenant PostgreSQL & pgvector RAG",
-      pt: "PRANCHA 02 — ERP jurídico em binário único Rust/Go, PostgreSQL multi-tenant e RAG",
+      en: "PLATE 02 — Single-binary Rust legal ERP, multi-tenant PostgreSQL & pgvector RAG",
+      pt: "PRANCHA 02 — ERP jurídico em binário único Rust, PostgreSQL multi-tenant e RAG",
     },
     caseStudy: caseStudies.actaz,
   },
   {
-    slug: "ignis",
+    slug: "bloodgres",
     index: "03",
-    title: "Ignis (IgnisTalks)",
+    title: "Bloodgres",
     subtitle: {
-      en: "Real-time cross-cultural communication intelligence (~1s latency)",
-      pt: "Inteligência de comunicação intercultural em tempo real (~1s de latência)",
+      en: "Embeddable PostgreSQL-dialect database written from scratch",
+      pt: "Banco de dados embutível com dialeto PostgreSQL, escrito do zero",
     },
     categoryLabel: {
-      en: "Product · AI Communication",
-      pt: "Produto · Comunicação & IA",
+      en: "Open Source / Systems · Database",
+      pt: "Open Source / Sistemas · Banco de Dados",
     },
-    badgeTone: "production",
-    filters: ["production", "systems-ai"],
+    badgeTone: "systems",
+    filters: ["systems-ai"],
     tier: 1,
     featured: true,
     summary: {
-      en: "Real-time cross-cultural communication intelligence for global teams. Whispers missing words, false friends, idioms, and cultural 'soft nos' privately in ~1 second alongside Zoom, Teams, Meet, Slack, WhatsApp, or in-room calls—with no meeting bot and no voice recording.",
-      pt: "Inteligência de comunicação intercultural em tempo real para times globais. Sugere discretamente palavras faltantes, falsos cognatos, expressões idiomáticas e 'nãos suaves' culturais em ~1 segundo junto a Zoom, Teams, Meet, Slack, WhatsApp ou reuniões presenciais—sem bot na reunião e sem gravação de voz.",
+      en: "Embeddable PostgreSQL-dialect database written from scratch in Blood. It runs inside your process, in the browser as a 1.5 MiB WebAssembly module, or behind a standard PostgreSQL connection. Results are checked against a live PostgreSQL 16.",
+      pt: "Banco de dados embutível com dialeto PostgreSQL, escrito do zero em Blood. Roda dentro do seu processo, no navegador como um módulo WebAssembly de 1,5 MiB, ou atrás de uma conexão PostgreSQL padrão. Os resultados são conferidos com um PostgreSQL 16 real.",
     },
     highlightMetric: {
-      en: "~1s private real-time cues · Zero recording",
-      pt: "Sugestões privadas em ~1s · Zero gravação",
+      en: "v0.6.0 · First query on a new database in under 1 ms",
+      pt: "v0.6.0 · Primeira consulta em um banco novo em menos de 1 ms",
     },
-    stack: ["TypeScript", "Deno", "Real-Time Speech AI", "Language Intelligence", "Privacy by Design"],
-    url: "https://ignis.ignistalks.deno.net/",
-    urlType: "live",
-    image: "/images/project-ignis.jpg",
-    imageCaption: {
-      en: "PLATE 03 — Sub-second acoustic language cues across global distributed calls",
-      pt: "PRANCHA 03 — Sugestões linguísticas em ~1s em chamadas globais distribuídas",
-    },
-    caseStudy: caseStudies.ignis,
+    stack: ["Blood", "Rust", "WebAssembly (WASM)", "TypeScript", "PostgreSQL protocol", "pgvector", "Tokio"],
+    url: "https://github.com/bloodgres/bloodgres",
+    urlType: "repo",
+    caseStudy: caseStudies.bloodgres,
   },
   {
-    slug: "lambda-pdf",
+    slug: "blood-pdf",
     index: "04",
-    title: "lambda-pdf",
+    title: "blood-pdf",
     subtitle: {
-      en: "Skia-based HTML-to-PDF engine compiled to inline WASM for AWS Lambda",
-      pt: "Engine HTML-para-PDF baseada em Skia compilada em WASM inline para AWS Lambda",
+      en: "HTML and CSS to PDF without a browser",
+      pt: "HTML e CSS para PDF sem navegador",
     },
     categoryLabel: {
       en: "Open Source / Systems · WASM",
@@ -140,8 +138,108 @@ export const projects: ProjectItem[] = [
     tier: 1,
     featured: true,
     summary: {
-      en: "Lightweight, Skia-based HTML-to-PDF generation library (@aprova/lambda-pdf on JSR) targeting AWS Lambda with zero headless browser overhead. Compiles Rust + Skia to inline WebAssembly (wasm32-unknown-emscripten) bundled as a single Lambda-friendly JS module.",
-      pt: "Biblioteca leve de geração de PDF a partir de HTML baseada em Skia (@aprova/lambda-pdf no JSR) para AWS Lambda com zero overhead de navegador headless. Compila Rust + Skia para WebAssembly inline (wasm32-unknown-emscripten) empacotado em um único módulo JS.",
+      en: "Turns HTML and CSS into PDF without a browser, in one WebAssembly file of about a third of a megabyte. Runs on Cloudflare Workers, Node.js, Deno, Bun and in browsers. An early version, in active development.",
+      pt: "Transforma HTML e CSS em PDF sem navegador, em um único arquivo WebAssembly de cerca de um terço de megabyte. Roda em Cloudflare Workers, Node.js, Deno, Bun e em navegadores. Versão inicial, em desenvolvimento ativo.",
+    },
+    highlightMetric: {
+      en: "98% of words land where Chromium puts them, on 46 real pages",
+      pt: "98% das palavras ficam onde o Chromium as coloca, em 46 páginas reais",
+    },
+    stack: ["Blood", "WebAssembly (WASM)", "JavaScript", "Cloudflare Workers", "Node.js", "Deno", "Bun"],
+    url: "https://github.com/luisfelipeluis49/blood-pdf",
+    urlType: "repo",
+    caseStudy: caseStudies["blood-pdf"],
+  },
+  {
+    slug: "mai",
+    index: "05",
+    title: "M&Ai",
+    subtitle: {
+      en: "AI agents and valuation engines for mergers and acquisitions",
+      pt: "Agentes de IA e motores de valuation para fusões e aquisições",
+    },
+    categoryLabel: {
+      en: "In Development · Fintech AI",
+      pt: "Em Desenvolvimento · Fintech IA",
+    },
+    badgeTone: "systems",
+    filters: ["systems-ai"],
+    tier: 1,
+    featured: true,
+    summary: {
+      en: "Platform for mergers and acquisitions work, in development. It brings together specialised AI agents, valuation and buyer matching engines, document generation and a workspace for bankers. The current version runs locally with demo data.",
+      pt: "Plataforma para o trabalho de fusões e aquisições, em desenvolvimento. Reúne agentes de IA especializados, motores de valuation e de busca de compradores, geração de documentos e um espaço de trabalho para banqueiros. A versão atual roda localmente com dados de demonstração.",
+    },
+    highlightMetric: {
+      en: "652 commits · 8 agent roles · Key decisions reserved for people",
+      pt: "652 commits · 8 papéis de agentes · Decisões-chave reservadas a pessoas",
+    },
+    stack: ["TypeScript", "Deno", "Next.js 16", "React 19", "PostgreSQL", "pgvector", "Mastra", "Google Gemini", "ONNX", "Docker"],
+    url: "https://github.com/M-Ai-Fintech/mai",
+    urlType: "repo",
+    caseStudy: caseStudies.mai,
+  },
+  {
+    slug: "ignis",
+    index: "06",
+    title: "Ignis (IgnisTalks)",
+    subtitle: {
+      en: "Private, real-time help for cross-cultural meetings",
+      pt: "Ajuda privada e em tempo real para reuniões interculturais",
+    },
+    categoryLabel: {
+      en: "In Development · AI Communication",
+      pt: "Em Desenvolvimento · Comunicação & IA",
+    },
+    badgeTone: "production",
+    filters: ["production", "systems-ai"],
+    tier: 1,
+    featured: true,
+    summary: {
+      en: "Cross-cultural communication intelligence for global teams, in development. Designed to notice a missing word, a switch of language or an idiom during a meeting and help privately, without a meeting bot. The first language pairs are English with Brazilian Portuguese and with Latin American Spanish.",
+      pt: "Inteligência de comunicação intercultural para times globais, em desenvolvimento. Projetada para perceber uma palavra que falta, uma troca de idioma ou uma expressão durante a reunião e ajudar em particular, sem bot na chamada. Os primeiros pares são inglês com português brasileiro e com espanhol latino-americano.",
+    },
+    highlightMetric: {
+      en: "In development · Public code · No meeting bot",
+      pt: "Em desenvolvimento · Código público · Sem bot na reunião",
+    },
+    stack: [
+      "TypeScript",
+      "Deno",
+      "Rust",
+      "PostgreSQL",
+      "Real-Time Speech AI",
+      "Language Intelligence",
+      "Privacy by Design",
+    ],
+    url: "https://github.com/luisfelipeluis49/ignis",
+    urlType: "repo",
+    image: "/images/project-ignis.jpg",
+    imageCaption: {
+      en: "PLATE 06 — Private language cues for global distributed calls",
+      pt: "PRANCHA 06 — Sugestões linguísticas privadas para chamadas globais distribuídas",
+    },
+    caseStudy: caseStudies.ignis,
+  },
+  {
+    slug: "lambda-pdf",
+    index: "07",
+    title: "lambda-pdf",
+    subtitle: {
+      en: "Skia-based HTML-to-PDF engine compiled to inline WASM for AWS Lambda and edge runtimes",
+      pt: "Engine HTML-para-PDF baseada em Skia compilada em WASM inline para AWS Lambda e runtimes edge",
+    },
+    categoryLabel: {
+      en: "Open Source / Systems · WASM",
+      pt: "Open Source / Sistemas · WASM",
+    },
+    badgeTone: "systems",
+    filters: ["systems-ai"],
+    tier: 1,
+    featured: true,
+    summary: {
+      en: "Lightweight, Skia-based HTML-to-PDF generation library (@pdfs/lambda-pdf on npm and JSR) with zero headless browser overhead. Compiles Rust + Skia to inline WebAssembly (wasm32-unknown-emscripten) bundled as a single JS module running on AWS Lambda, Cloudflare Workers, Deno, Node.js, and Bun.",
+      pt: "Biblioteca leve de geração de PDF a partir de HTML baseada em Skia (@pdfs/lambda-pdf no npm e no JSR) com zero overhead de navegador headless. Compila Rust + Skia para WebAssembly inline (wasm32-unknown-emscripten) empacotado em um único módulo JS que roda em AWS Lambda, Cloudflare Workers, Deno, Node.js e Bun.",
     },
     highlightMetric: {
       en: "Zero headless Chromium · Single inline WASM module",
@@ -153,6 +251,7 @@ export const projects: ProjectItem[] = [
       "Skia",
       "WebAssembly (WASM)",
       "Emscripten",
+      "Cloudflare Workers",
       "Deno",
       "JSR",
       "AWS Lambda",
@@ -161,14 +260,14 @@ export const projects: ProjectItem[] = [
     urlType: "repo",
     image: "/images/project-lambda-pdf.jpg",
     imageCaption: {
-      en: "PLATE 04 — Rust + Skia compiled to inline WASM for serverless AWS Lambda",
-      pt: "PRANCHA 04 — Rust + Skia compilados em WASM inline para AWS Lambda serverless",
+      en: "PLATE 07 — Rust + Skia compiled to inline WASM for serverless AWS Lambda",
+      pt: "PRANCHA 07 — Rust + Skia compilados em WASM inline para AWS Lambda serverless",
     },
     caseStudy: caseStudies["lambda-pdf"],
   },
   {
     slug: "arya",
-    index: "05",
+    index: "08",
     title: "Arya",
     subtitle: {
       en: "Dual-agent LLM fintech due diligence & Policy Validator Copilot",
@@ -196,7 +295,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "opencity",
-    index: "06",
+    index: "09",
     title: "OpenCity",
     subtitle: {
       en: "3D mobile metaverse city simulation driven by Open Finance events",
@@ -224,7 +323,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "gepeto",
-    index: "07",
+    index: "10",
     title: "GEPETO",
     subtitle: {
       en: "Capstone (TCC) management web portal & Android grading app",
@@ -252,7 +351,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "gammaro-goncalves",
-    index: "08",
+    index: "11",
     title: "Gammaro & Gonçalves Website",
     subtitle: {
       en: "Neo-classical editorial SSR site for a São Paulo corporate law firm",
@@ -267,20 +366,18 @@ export const projects: ProjectItem[] = [
     tier: 3,
     featured: false,
     repositoryNote: {
-      en: "Flagship Site/* SSR module inside the ActaZ repository",
-      pt: "Módulo SSR Site/* principal dentro do repositório ActaZ",
+      en: "Built inside ActaZ, which is closed source",
+      pt: "Construído dentro do ActaZ, que tem código fechado",
     },
     summary: {
       en: "Neo-classical editorial institutional SSR website for São Paulo corporate law firm Gammaro & Gonçalves Sociedade de Advogados, built as the flagship Site/* module inside ActaZ with OAB Provimento 205/2021 compliance.",
       pt: "Site institucional SSR editorial neoclássico para a Gammaro & Gonçalves Sociedade de Advogados em São Paulo, construído como módulo principal Site/* dentro do ActaZ em conformidade com o Provimento OAB 205/2021.",
     },
     stack: ["Inertia v3", "React", "TypeScript", "Tailwind CSS v4", "SSR (ActaZ)"],
-    url: "https://github.com/luisfelipeluis49/actaz",
-    urlType: "repo",
   },
   {
     slug: "casa-santelle",
-    index: "09",
+    index: "12",
     title: "Casa Santelle",
     subtitle: {
       en: "Institutional site & digital catalog for an Italo-Brazilian gelateria",
@@ -304,7 +401,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "porto-facil",
-    index: "10",
+    index: "13",
     title: "Porto Fácil",
     subtitle: {
       en: "Operations dashboard UI prototype for Porto Seguro's Porto Fácil",
@@ -329,7 +426,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "aroma-coffee",
-    index: "11",
+    index: "14",
     title: "Aroma Coffee",
     subtitle: {
       en: "Interactive product showcase UI prototype for canned iced coffee",
