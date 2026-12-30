@@ -119,6 +119,11 @@ export const projects: ProjectItem[] = [
     stack: ["Blood", "Rust", "WebAssembly (WASM)", "TypeScript", "PostgreSQL protocol", "pgvector", "Tokio"],
     url: "https://github.com/bloodgres/bloodgres",
     urlType: "repo",
+    image: "/images/project-bloodgres.jpg",
+    imageCaption: {
+      en: "PLATE 03 — Embeddable PostgreSQL-dialect engine in Blood, Rust & WebAssembly",
+      pt: "PRANCHA 03 — Motor embutível com dialeto PostgreSQL em Blood, Rust e WebAssembly",
+    },
     caseStudy: caseStudies.bloodgres,
   },
   {
@@ -148,6 +153,11 @@ export const projects: ProjectItem[] = [
     stack: ["Blood", "WebAssembly (WASM)", "JavaScript", "Cloudflare Workers", "Node.js", "Deno", "Bun"],
     url: "https://github.com/luisfelipeluis49/blood-pdf",
     urlType: "repo",
+    image: "/images/project-blood-pdf.jpg",
+    imageCaption: {
+      en: "PLATE 04 — Browserless HTML & CSS to PDF in a single WebAssembly module",
+      pt: "PRANCHA 04 — HTML e CSS para PDF sem navegador em um único módulo WebAssembly",
+    },
     caseStudy: caseStudies["blood-pdf"],
   },
   {
